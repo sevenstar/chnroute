@@ -143,7 +143,6 @@ add list=dpbr-CN address=39.64.0.0/11
 add list=dpbr-CN address=39.96.0.0/13
 add list=dpbr-CN address=39.104.0.0/14
 add list=dpbr-CN address=39.108.0.0/16
-add list=dpbr-CN address=39.109.50.0/23
 add list=dpbr-CN address=39.125.80.0/24
 add list=dpbr-CN address=39.128.0.0/10
 add list=dpbr-CN address=40.72.0.0/15
@@ -835,7 +834,6 @@ add list=dpbr-CN address=82.139.194.0/24
 add list=dpbr-CN address=82.139.204.0/24
 add list=dpbr-CN address=82.139.219.0/24
 add list=dpbr-CN address=82.152.129.0/24
-add list=dpbr-CN address=82.152.142.0/24
 add list=dpbr-CN address=82.153.216.0/24
 add list=dpbr-CN address=82.156.0.0/15
 add list=dpbr-CN address=87.76.221.0/24
@@ -1312,6 +1310,7 @@ add list=dpbr-CN address=103.140.14.0/23
 add list=dpbr-CN address=103.141.10.0/23
 add list=dpbr-CN address=103.142.82.0/24
 add list=dpbr-CN address=103.142.96.0/23
+add list=dpbr-CN address=103.142.102.0/24
 add list=dpbr-CN address=103.142.234.0/23
 add list=dpbr-CN address=103.143.16.0/22
 add list=dpbr-CN address=103.143.228.0/23
@@ -3319,6 +3318,7 @@ add list=dpbr-CN address=198.208.63.0/24
 add list=dpbr-CN address=198.208.67.0/24
 add list=dpbr-CN address=198.208.112.0/23
 add list=dpbr-CN address=199.19.20.0/23
+add list=dpbr-CN address=199.19.22.0/24
 add list=dpbr-CN address=199.182.239.0/24
 add list=dpbr-CN address=199.190.46.0/24
 add list=dpbr-CN address=199.244.144.0/24
